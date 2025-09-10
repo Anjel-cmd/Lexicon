@@ -1,0 +1,14 @@
+[
+    {
+        "id": "r1",
+        "userId": "user2",
+        "bookId": "b3",
+        "status": "Pending"
+    },
+    {
+        "id": "68a6723aba30d",
+        "userId": "user3",
+        "bookId": "b1",
+        "status": "Pending"
+    }
+]
